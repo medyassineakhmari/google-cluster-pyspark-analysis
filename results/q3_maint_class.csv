@@ -1,0 +1,4 @@
+cpus,total_machines,machines_with_maint,pct_machines_affected,num_maint,maint_per_machine,avg_downtime_hours,pct_cpu_lost_full,pct_cpu_lost_active
+0.25,126,71,56.35,101,0.802,9.37,1.079,1.096
+0.5,11659,4700,40.31,8141,0.698,4.98,0.499,0.5
+1.0,798,326,40.85,618,0.774,2.93,0.326,0.327

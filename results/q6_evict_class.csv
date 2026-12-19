@@ -1,0 +1,5 @@
+scheduling_class,total_tasks,evicted_tasks,total_evict_events,total_sched_events,avg_priority,pct_finished,evict_prob_pct,evicts_per_task,evicts_per_sched_pct
+0,256684,10573,15342,262239,2.66,76.0,4.12,0.06,5.85
+1,39177,4143,8860,54893,3.34,67.12,10.58,0.226,16.14
+2,20840,2656,5148,75369,2.77,43.29,12.74,0.247,6.83
+3,1150,555,1051,2645,3.65,0.0,48.26,0.914,39.74

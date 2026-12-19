@@ -1,0 +1,5 @@
+size_bucket,num_jobs,avg_tasks,avg_machines,avg_ratio,pct_all_same,pct_all_diff
+1) 2-5 tasks,561,2.7,2.7,0.999,0.0,99.47
+2) 6-20 tasks,1774,14.0,14.0,0.999,0.0,99.44
+3) 21-100 tasks,566,52.8,52.6,0.996,0.0,93.46
+4) >100 tasks,311,754.6,692.2,0.977,0.0,60.45

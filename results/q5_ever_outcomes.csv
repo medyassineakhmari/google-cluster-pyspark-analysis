@@ -1,0 +1,13 @@
+entity,outcome,count,pct
+jobs,evicted,0,0.0
+jobs,killed,5087,39.56
+jobs,evicted_or_killed,5087,39.56
+jobs,failed,111,0.86
+jobs,finished,7485,58.2
+jobs,lost,0,0.0
+tasks,evicted,17927,5.64
+tasks,killed,58167,18.3
+tasks,evicted_or_killed,73943,23.26
+tasks,failed,2777,0.87
+tasks,finished,230391,72.48
+tasks,lost,0,0.0

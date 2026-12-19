@@ -1,0 +1,6 @@
+pyspark
+pandas<3.0.0
+numpy
+matplotlib
+pyarrow
+gsutil
