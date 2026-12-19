@@ -9,11 +9,11 @@ This project explores the Google Cluster Data 2011 trace using Apache Spark (PyS
 - `src/q1_q3_machines.py` - Hardware configurations, power loss during maintenance, and downtime by CPU class.
 - `src/q4_q6_jobs_tasks.py` - Scheduling classes, job/task lifecycle outcomes, and eviction rates.
 - `src/q7_locality.py` - Task co-location and locality analysis.
-- `src/q8_request_vs_usage.py` - Comparison between requested and actual CPU/memory usage.
-- `src/q9_q10_machine_load.py` - Machine utilization vs evictions and resource over-commitment.
+- `src/q8_req_vs_usage.py` - Comparison between requested and actual CPU/memory usage.
+- `src/q9_q10_machines_load.py` - Machine utilization vs evictions and resource over-commitment.
 - `src/q11_noisy_neighbor.py` - Machine-level vs within-task CPI analysis (noisy neighbor check).
 - `src/q12_users_pareto.py` - User concentration (Pareto) and CPU/memory waste.
-- `src/ext1_perf.py` - Spark benchmarks (core scaling, shuffle partitions, caching).
+- `src/ext1_spark_perf.py` - Spark benchmarks (core scaling, shuffle partitions, caching).
 - `src/ext2_df_vs_rdd.py` - DataFrame API vs RDD API comparison.
 - `src/make_plots.py` - Generates summary figures from exported CSVs in `results/`.
 - `results/` - Aggregated CSV outputs produced by the scripts.
