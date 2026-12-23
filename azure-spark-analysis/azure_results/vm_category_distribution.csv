@@ -1,0 +1,4 @@
+vm_category,n_vms,avg_cores,pct_vms
+Unkown,1172597,2.77,58.23
+Delay-insensitive,780488,2.29,38.76
+Interactive,60682,2.15,3.01
