@@ -65,7 +65,7 @@ From the project root, create a virtual environment and install the dependencies
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 ### 2. Download the Dataset
@@ -90,8 +90,8 @@ Each script writes its aggregated CSVs directly into `results/`:
 python src/q1_q3_machines.py
 python src/q4_q6_jobs_tasks.py
 python src/q7_locality.py
-python src/q8_request_vs_usage.py
-python src/q9_q10_machine_load.py
+python src/q8_req_vs_usage.py
+python src/q9_q10_machines_load.py
 python src/q11_noisy_neighbor.py
 python src/q12_users_pareto.py
 python src/ext2_df_vs_rdd.py
@@ -102,13 +102,13 @@ Run the benchmark suite across core counts, shuffle partition counts, and cachin
 
 ```bash
 rm -f results/ext1_perf.csv
-python src/ext1_perf.py local[1] 200 1
-python src/ext1_perf.py local[2] 200 1
-python src/ext1_perf.py local[4] 200 1
-python src/ext1_perf.py local[*] 200 1
-python src/ext1_perf.py local[*] 8 1
-python src/ext1_perf.py local[*] 32 1
-python src/ext1_perf.py local[*] 200 0
+python src/ext1_spark_perf.py local[1] 200 1
+python src/ext1_spark_perf.py local[2] 200 1
+python src/ext1_spark_perf.py local[4] 200 1
+python src/ext1_spark_perf.py local[*] 200 1
+python src/ext1_spark_perf.py local[*] 8 1
+python src/ext1_spark_perf.py local[*] 32 1
+python src/ext1_spark_perf.py local[*] 200 0
 ```
 
 ### 5. Generate the Figures
