@@ -1,0 +1,7 @@
+metric,total,top10_users,top10_pct
+n_jobs,13819.0,37,88.0
+n_tasks,317851.0,37,91.4
+n_evicts,30401.0,37,91.3
+n_kills,111647.0,37,96.6
+cpu_waste_h,13894.6,37,90.9
+mem_waste_h,8286.0,37,89.9

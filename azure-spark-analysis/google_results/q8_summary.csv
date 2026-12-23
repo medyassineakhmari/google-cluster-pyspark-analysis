@@ -1,0 +1,2 @@
+corr_cpu_avg,corr_cpu_max,corr_mem_avg,corr_mem_max,avg_cpu_req,avg_cpu_used,avg_mem_req,avg_mem_used,pct_avg_cpu_over_req,pct_avg_mem_over_req,n_tasks,n_changed_req
+0.21535038701497633,0.23564099440718753,0.599599840127821,0.6231330802636023,0.03941,0.012,0.02663,0.00536,7.49,0.35,298197,140
