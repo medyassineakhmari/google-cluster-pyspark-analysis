@@ -1,0 +1,6 @@
+grouping,n_groups,variance_explained_pct
+VM size,16,4.87
+Workload category,3,1.74
+Subscription,5958,44.75
+Subscription + size,11378,49.04
+Deployment,35941,51.15
