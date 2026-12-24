@@ -1,0 +1,2 @@
+n_vms,n_subscriptions,n_deployments,core_h,used_core_h,weighted_cpu_pct,mean_vm_cpu_pct,median_vm_cpu_pct,median_lifetime_h,min_lifetime_h,censored_pct,corr_cores_used_cores,corr_cores_cpu_pct
+2013767,5958,35941,237806989.41642118,19812574.613034308,8.331367661503307,15.13443038938976,10.459166333333332,0.6666666666666666,0.0,9.18025769614856,0.3697810471719461,-0.20579120879077087

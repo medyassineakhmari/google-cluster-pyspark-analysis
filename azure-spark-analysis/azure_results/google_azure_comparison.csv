@@ -1,0 +1,6 @@
+metric,google,azure,unit
+CPU-hours used / reserved,38.5188,8.3314,%
+"Correlation, CPU reserved vs CPU used",0.2154,0.3698,Pearson r
+Top 10% share: tasks / VMs,91.4394,94.2014,%
+Top 10% share: CPU-hours reserved,90.3392,74.4373,%
+Top 10% share: CPU-hours used,96.5969,86.1799,%

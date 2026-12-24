@@ -1,0 +1,5 @@
+.venv/
+venv/
+azure_data/
+__pycache__/
+*.pyc
