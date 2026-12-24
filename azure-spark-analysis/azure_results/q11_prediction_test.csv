@@ -1,0 +1,5 @@
+guess_based_on,n_new_vms,pct_group_seen_before,mean_error_points,pct_within_10_points
+Same guess for all,1093678,100.0,11.92,44.51
+VM size,1093678,100.0,11.82,49.75
+Customer,1093678,97.47,8.5,69.01
+Customer + size,1093678,97.17,8.19,70.26

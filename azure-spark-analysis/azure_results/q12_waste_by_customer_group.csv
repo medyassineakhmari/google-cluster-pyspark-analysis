@@ -1,0 +1,4 @@
+customer_group,n_customers,pct_reserved,pct_wasted,cpu_used_pct
+1) Top 1%,59,37.61,37.49,8.61
+2) Next 9%,536,36.81,36.26,9.71
+3) Other 90%,5363,25.58,26.25,5.94
